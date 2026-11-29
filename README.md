@@ -52,11 +52,11 @@ Após os três cálculos, os resultados exibidos junto ao menu são:
 
 ```text
 Transferência de calor máxima admissível: 4.19 (W/m)
-Resistência térmica necessária: 4.77 (K/W)
+Resistência térmica necessária: 4.77 (K.m/W)
 Espessura do isolante: 0.05 (m)
 ```
 
-O exemplo reproduz as mensagens da versão atual. A unidade da resistência térmica aparece como `K/W` no programa, mas o enunciado pede `K·m/W`. Essa indicação ainda precisa ser corrigida no código.
+O exemplo reproduz as mensagens da versão atual.
 
 ### O que foi praticado
 
